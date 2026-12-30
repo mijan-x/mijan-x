@@ -4,7 +4,7 @@
 -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=205&color=0:070B18,55:15113B,100:063B50&text=Md.%20Mijanur%20Rahman&fontColor=FFFFFF&fontSize=54&fontAlignY=39&animation=fadeIn&desc=BUILDING%20INTELLIGENT%20PRODUCTS%20THAT%20SOLVE%20REAL%20PROBLEMS&descSize=13&descAlignY=66" width="100%" alt="Md. Mijanur Rahman — building intelligent products that solve real problems">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=205&color=0:070B18,55:15113B,100:063B50&text=Md.%20Mijanur%20Rahman&fontColor=FFFFFF&fontSize=54&fontAlignY=39&animation=fadeIn&desc=BUILDING%20INTELLIGENT%20PRODUCTS%20THAT%20SOLVE%20REAL%20PROBLEMS&descSize=22&descAlignY=68" width="100%" alt="Md. Mijanur Rahman — building intelligent products that solve real problems">
 </p>
 
 <p align="center">
@@ -14,13 +14,16 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1000&color=00CFE8&center=true&vCenter=true&width=700&height=42&lines=CSE+Student+%40+Jahangirnagar+University;Aspiring+Software+Engineer;AI+%7C+Web+Development+%7C+Product+Building;Turning+ideas+into+useful+software" alt="CSE student, aspiring software engineer, and product builder">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1000&color=5429FF&center=true&vCenter=true&width=700&height=42&lines=CSE+Student+%40+Jahangirnagar+University;Aspiring+Software+Engineer;AI+%7C+Web+Development+%7C+Product+Building;Turning+ideas+into+useful+software">
+    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1000&color=00CFE8&center=true&vCenter=true&width=700&height=42&lines=CSE+Student+%40+Jahangirnagar+University;Aspiring+Software+Engineer;AI+%7C+Web+Development+%7C+Product+Building;Turning+ideas+into+useful+software" alt="CSE student, aspiring software engineer, and product builder">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://mijan-x.github.io">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/mi-jan-ur/">LinkedIn</a> ·
-  <a href="mailto:mijan.std@gmail.com">Email</a>
+  <a href="https://mijan-x.github.io"><img src="https://img.shields.io/badge/Portfolio-0D1324?style=for-the-badge&logo=githubpages&logoColor=00CFE8" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/mi-jan-ur/"><img src="https://img.shields.io/badge/LinkedIn-0D1324?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzAwRTVGRiI%2BPGNpcmNsZSBjeD0iNC41IiBjeT0iNC41IiByPSIyLjUiLz48cGF0aCBkPSJNMi41IDloNHYxM2gtNHpNOS41IDloMy44djEuOGMuNi0xLjEgMi0yLjEgNC0yLjEgMy43IDAgNC43IDIuMyA0LjcgNS44VjIyaC00di02LjZjMC0xLjYtLjMtMy0yLTMtMS44IDAtMi41IDEuMy0yLjUgM1YyMmgtNHoiLz48L3N2Zz4%3D" alt="LinkedIn"></a>
+  <a href="mailto:mijan.std@gmail.com"><img src="https://img.shields.io/badge/Email-0D1324?style=for-the-badge&logo=gmail&logoColor=00CFE8" alt="Email"></a>
 </p>
 
 ---
@@ -51,6 +54,17 @@ I enjoy turning ideas into working applications, collaborating with teams, and t
   <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,fastapi,supabase,postgres,opencv&theme=dark" alt="HTML, CSS, React, Next.js, Tailwind CSS, FastAPI, Supabase, PostgreSQL and OpenCV">
 </p>
 
+**AI & Backend**
+
+<p>
+  <img src="https://img.shields.io/badge/LLM_Tool_Calling-0D1324?style=for-the-badge" alt="LLM tool calling">
+  <img src="https://img.shields.io/badge/RAG-0D1324?style=for-the-badge" alt="Retrieval-augmented generation">
+  <img src="https://img.shields.io/badge/pgvector-0D1324?style=for-the-badge&logo=postgresql&logoColor=00CFE8" alt="pgvector">
+  <img src="https://img.shields.io/badge/Gemini_API-0D1324?style=for-the-badge&logo=googlegemini&logoColor=00CFE8" alt="Gemini API">
+  <img src="https://img.shields.io/badge/Claude_API-0D1324?style=for-the-badge&logo=claude&logoColor=00CFE8" alt="Claude API">
+  <img src="https://img.shields.io/badge/Docker-0D1324?style=for-the-badge&logo=docker&logoColor=00CFE8" alt="Docker">
+</p>
+
 **Tools**
 
 <p>
@@ -69,7 +83,7 @@ A few projects where I've enjoyed solving real problems and working with a team.
 Estimates household electricity bills using local tariffs, explains the factors driving costs, and suggests ways to save. Supports Bangla and English through voice or text.
 
 - **Role:** Team Leader · 5 members
-- **Focus:** AI · Energy insights · Bilingual experience
+- **Engineering:** A tool-calling agent (Qwen, with Gemini as backup) with hybrid RAG on pgvector. The model never does the maths: a tested engine calculates every bill, and it matched 7 real bills to the taka.
 - **Links:** [Live App](https://bill-bachao-navy.vercel.app) · [Source Code](https://github.com/mijan-x/bill-bachao)
 
 ### 🛡️ Mobile Money Scam Shield
@@ -78,7 +92,7 @@ Estimates household electricity bills using local tariffs, explains the factors 
 Checks payment screenshots and suspicious messages for signs of scams, then explains the signals behind a warning to help people make safer decisions.
 
 - **Role:** Team Leader · 3 members
-- **Focus:** Fraud awareness · Image and message analysis
+- **Engineering:** Explainable rules with an optional AI layer that can never lower a risk the rules found. Tested on 108 labelled Bangla, English and Banglish messages.
 - **Links:** [Live App](https://scam-shield-two-topaz.vercel.app) · [Source Code](https://github.com/mijan-x/scam-shield)
 
 ### 🌙 Night Watch
@@ -87,7 +101,7 @@ Checks payment screenshots and suspicious messages for signs of scams, then expl
 A fraud detection engine for a fictional bank. Converts plain-English rules into structured checks and handles events that arrive late, more than once, or out of order.
 
 - **Role:** Team Leader · 4 members
-- **Focus:** Backend engineering · Rule processing · Event handling
+- **Engineering:** Claude compiles plain-English rules into validated JSON. A FastAPI service then applies them to late, duplicate and out-of-order events while keeping balances exact.
 - **Links:** [Source Code](https://github.com/mijan-x/ByteCity_JU)
 
 ### 🏡 Bhag-Batoara
@@ -96,6 +110,7 @@ A fraud detection engine for a fictional bank. Converts plain-English rules into
 Helps families work through inherited-property distribution while protecting each heir's individual values.
 
 - **Role:** Team of 4 · Database, authentication and privacy
+- **Engineering:** Designed the Postgres Row Level Security that stops heirs from reading each other's private values.
 - **Links:** [Live App](https://bhag-batoara.vercel.app) · [Source Code](https://github.com/mijan-x/BhagBatoara_JU)
 
 ### 🛍️ E-commerce & Product Ventures
@@ -126,10 +141,6 @@ Building and experimenting with online stores using React, TypeScript and Supaba
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mijan-x&layout=compact&langs_count=7&hide_border=true&bg_color=0D1324&title_color=00CFE8&text_color=C9D1D9" alt="Most used programming languages">
 </p>
 
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com/?user=mijan-x&hide_border=true&background=0D1324&ring=7957FF&fire=00CFE8&currStreakNum=FFFFFF&currStreakLabel=00CFE8&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak">
-</p>
-
 ### Contribution Graph
 
 <p align="center">
@@ -143,14 +154,7 @@ Building and experimenting with online stores using React, TypeScript and Supaba
 
 ## Let's Connect
 
-I'm always interested in connecting with fellow developers, learning from the community, and collaborating on meaningful projects.
-
-<p align="center">
-  <a href="https://mijan-x.github.io"><img src="https://img.shields.io/badge/Portfolio-0D1324?style=for-the-badge&logo=githubpages&logoColor=00CFE8" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/mi-jan-ur/"><img src="https://img.shields.io/badge/LinkedIn-0D1324?style=for-the-badge&logo=linkedin&logoColor=00CFE8" alt="LinkedIn"></a>
-  <a href="mailto:mijan.std@gmail.com"><img src="https://img.shields.io/badge/Email-0D1324?style=for-the-badge&logo=gmail&logoColor=00CFE8" alt="Email"></a>
-  <a href="https://github.com/mijan-x"><img src="https://img.shields.io/badge/GitHub-0D1324?style=for-the-badge&logo=github&logoColor=00CFE8" alt="GitHub"></a>
-</p>
+I'm always interested in connecting with fellow developers, learning from the community, and collaborating on meaningful projects. The quickest way to reach me is [email](mailto:mijan.std@gmail.com).
 
 <p align="center">
   <em>“The best way to predict the future is to build it.”</em>
