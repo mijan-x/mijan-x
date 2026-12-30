@@ -25,12 +25,11 @@ location: Sirajganj, Bangladesh
 role: Computer Science & Engineering Student
 university: Jahangirnagar University (2024 to 2028, expected)
 career_goal: Software Engineer
-looking_for: Software internship or junior developer role
 currently: Running Blyver, my own online watch brand
 motto: "Consistency beats perfection."
 ```
 
-I'm a computer science student at Jahangirnagar University. I lead teams that build web and AI products, often for everyday problems in Bangladesh: electricity bills, mobile-money scams and dividing inherited property. I'm looking for a software internship or junior developer role.
+I'm a computer science student at Jahangirnagar University. I lead teams that build web and AI products, often for everyday problems in Bangladesh: electricity bills, mobile-money scams and dividing inherited property.
 
 **More about me:** [mijan-x.github.io](https://mijan-x.github.io)
 
