@@ -25,7 +25,6 @@ location: Sirajganj, Bangladesh
 role: Computer Science & Engineering Student
 university: Jahangirnagar University (2024 to 2028, expected)
 career_goal: Software Engineer
-currently: Running Blyver, my own online watch brand
 motto: "Consistency beats perfection."
 ```
 
