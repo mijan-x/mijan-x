@@ -25,7 +25,7 @@ location: Sirajganj, Bangladesh
 role: Computer Science & Engineering Student
 university: Jahangirnagar University (2024 to 2028, expected)
 career_goal: Software Engineer
-motto: "Consistency beats perfection."
+motto: "Satisfaction is Success"
 ```
 
 I'm a computer science student at Jahangirnagar University. I lead teams that build web and AI products, often for everyday problems in Bangladesh: electricity bills, mobile-money scams and dividing inherited property.
