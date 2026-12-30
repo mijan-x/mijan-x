@@ -119,16 +119,6 @@ Building and experimenting with online stores using React, TypeScript and Supaba
 
 ---
 
-## Education
-
-| Qualification | Institution | Year | Result |
-|---|---|---:|---:|
-| BSc, Computer Science & Engineering | Jahangirnagar University | 2024–2028 (expected) | CGPA 3.50 |
-| HSC, Science | Islamia Govt. College, Sirajganj | 2023 | GPA 5.00 |
-| SSC, Science | B. L. Govt. High School, Sirajganj | 2021 | GPA 5.00 |
-
----
-
 ## GitHub Activity
 
 <p align="center">
