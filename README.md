@@ -10,8 +10,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1200&color=5429FF&center=true&vCenter=true&width=600&height=50&lines=CSE+Student+at+Jahangirnagar+University;Aspiring+Software+Engineer;I+Lead+Teams+Building+Web+%26+AI+Products;Open+to+Internships+%26+Junior+Dev+Roles">
-    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1200&color=00E5FF&center=true&vCenter=true&width=600&height=50&lines=CSE+Student+at+Jahangirnagar+University;Aspiring+Software+Engineer;I+Lead+Teams+Building+Web+%26+AI+Products;Open+to+Internships+%26+Junior+Dev+Roles" alt="CSE student at Jahangirnagar University. Aspiring software engineer. I lead teams building web and AI products. Open to internships and junior developer roles.">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1200&color=5429FF&center=true&vCenter=true&width=600&height=50&lines=CSE+Student+at+Jahangirnagar+University;Aspiring+Software+Engineer">
+    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1200&color=00E5FF&center=true&vCenter=true&width=600&height=50&lines=CSE+Student+at+Jahangirnagar+University;Aspiring+Software+Engineer" alt="CSE student at Jahangirnagar University. Aspiring software engineer.">
   </picture>
 </p>
 
